@@ -1,0 +1,22 @@
+name: Critter
+
+on:
+  push:
+    paths: [.github/workflows/critter.yml]
+  workflow_dispatch:
+  schedule:
+    - cron: "34 1 * * *"
+
+permissions:
+  contents: write
+
+concurrency: critter
+
+jobs:
+  critter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aryamantepal/git-critters@v1
+        with:
+          activity: true
