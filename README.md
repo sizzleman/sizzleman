@@ -1,3 +1,13 @@
+<!-- git-critters:start -->
+<p align="center">
+  <a href="https://critters.aryamantepal.com">
+    <img src="critter.gif" width="720" alt="An evolving pixel-art git-critter" />
+  </a>
+  <br />
+  <sub>Made with <a href="https://github.com/aryamantepal/git-critters">git-critters</a> | <a href="https://critters.aryamantepal.com">Hatch your own</a></sub>
+</p>
+<!-- git-critters:end -->
+
 ## Hi, I’m Raghav 👋
 
 <!--
